@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Pang-Yen Wang</title>
 <meta name="description" content="Pang-Yen Wang, biochemist in the Netherlands, looking for a biochemistry job in applied R&amp;D.">
-<meta name="claude:search" content="A biochemist's personal website for employers, with work skills, experience, education, baking and running, plus contact links. A bright yellow page with an illustrated counter holding a flask, a pot, bread and a running shoe. An online CV and portfolio.">
+<meta name="claude:search" content="A biochemist's personal website for employers, with work skills, experience, education, cooking, baking and running, plus contact links. A bright yellow page with an illustrated counter holding a flask, a pot, bread and a running shoe. An online CV and portfolio.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Figtree:wght@400;600&display=swap">
 <style>
@@ -46,14 +46,17 @@ figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10
 dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{margin:0}
 .cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px}ol{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:28px}
 .yr{display:block;font:700 20px Gabarito,system-ui,sans-serif;color:light-dark(#b52a16,#ff9a80);margin-bottom:4px}.at{font-weight:600;margin:4px 0}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.vid{margin-top:14px;max-width:400px}.vid video{display:block;width:100%;height:auto;border-radius:10px;background:var(--plum)}
 .links{display:flex;flex-wrap:wrap;gap:12px}.btn.alt{background:var(--plum)}.btn.alt:hover{background:#4a2443}.foot .btn:focus-visible{outline-color:var(--plum)}
 .foot{background:var(--sun);color:var(--plum)}.foot .todo{border-color:var(--plum)}
-@media(max-width:700px){.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3{grid-template-columns:minmax(0,1fr)}.me{width:140px}.photo,.photo.big{min-height:150px}}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3:not(.g4){grid-template-columns:minmax(0,1fr)}.me{width:140px}.photo,.photo.big{min-height:150px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
 <header class="hero"><div class="band" style="padding-block:0">
-<nav aria-label="Sections"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#baking">Baking</a><a href="#workouts">Workouts</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Sections"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#cooking">Cooking</a><a href="#baking">Baking</a><a href="#workouts">Workouts</a><a href="#contact">Contact</a></nav>
 <div class="top"><img class="me" src="photos/pang-yen.jpg" width="396" height="396" alt="Pang-Yen Wang, smiling, with short black hair and glasses"><div><h1>Hi, I'm <span style="white-space:nowrap">Pang-Yen Wang</span></h1><p>I'm a biochemist in the Netherlands with more than six years of hands-on lab experience.</p>
 <p>I'm looking for a biochemistry job, ideally in applied R&amp;D for food or microbial biotechnology. Outside the lab I cook, bake, run and boulder.</p></div></div></div>
 <svg class="scene" viewBox="0 0 1200 400" role="img" aria-label="A kitchen counter with a lab flask, a steaming pot, a loaf of bread and a running shoe">
@@ -88,14 +91,20 @@ dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr)
 <li><span class="yr">2018–2020</span><div><h3>Master of Science in Chemistry</h3><p class="at">National Taiwan University</p><p>Thesis on the SMARCAL1 protein, observed directly with optical tweezers.</p></div></li>
 <li><span class="yr">2014–2018</span><div><h3>Bachelor of Science in Agricultural Chemistry</h3><p class="at">National Taiwan University</p></div></li></ol></div></div></section>
 
-<section class="band" id="baking"><div class="head"><h2>Baking</h2><p>I bake sourdough bread and cakes.</p></div>
-<div class="g3"><figure><img src="photos/sourdough.jpg" width="1150" height="1000" alt="A round, dark sourdough loaf with a cracked crust, resting on a blue and white checked cloth"><figcaption>Sourdough bread</figcaption></figure>
+<section class="band" id="cooking"><div class="head"><h2>Cooking</h2><p>Dishes I make at home.</p></div>
+<div class="g3"><figure><img src="photos/carbonara.jpg" width="1150" height="1000" loading="lazy" alt="Spaghetti with crisp browned pork and grated cheese in a wide grey bowl"><figcaption>Carbonara</figcaption></figure>
+<figure><img src="photos/beef-noodles.jpg" width="1150" height="1000" loading="lazy" alt="A white bowl filled with sliced beef, carrot, radish and spring onion"><figcaption>Taiwanese beef noodles</figcaption></figure>
+<figure><img src="photos/cacio-e-pepe.jpg" width="1150" height="1000" loading="lazy" alt="Thick pasta with black pepper and grated cheese on a white plate"><figcaption>Cacio e pepe</figcaption></figure></div></section>
+
+<section class="band soft" id="baking"><div class="head"><h2>Baking</h2><p>I bake sourdough bread and cakes.</p></div>
+<div class="g3 g4"><figure><img src="photos/sourdough.jpg" width="1150" height="1000" alt="A round, dark sourdough loaf with a cracked crust, resting on a blue and white checked cloth"><figcaption>Sourdough bread</figcaption></figure>
 <figure><img src="photos/cake.jpg" width="1150" height="1000" alt="A round chocolate cake covered in golden flaked almonds, on a baking tin base"><figcaption>Kladdkaka</figcaption></figure>
-<figure><img src="photos/sesame-bake.jpg" width="1150" height="1000" alt="A round golden pumpkin cake covered in sesame seeds, on a steel serving plate"><figcaption>Kolokythopita</figcaption></figure></div></section>
+<figure><img src="photos/sesame-bake.jpg" width="1150" height="1000" alt="A round golden pumpkin cake covered in sesame seeds, on a steel serving plate"><figcaption>Kolokythopita</figcaption></figure>
+<figure><img src="photos/banana-bread.jpg" width="1150" height="1000" loading="lazy" alt="A loaf of banana bread with a split crust, resting on a blue and white checked cloth"><figcaption>Banana bread</figcaption></figure></div></section>
 
 <section class="band train" id="workouts"><div class="g2"><div class="head"><h2>Workouts</h2><p>I run, boulder and enjoy endurance sports. I record my training on Strava.</p>
 <div><a class="btn strava" href="https://www.strava.com/athletes/142099331">See all my activities on Strava</a></div>
-</div>
+<figure class="vid"><video controls muted playsinline preload="none" poster="photos/bouldering.jpg" width="720" height="1050" src="videos/bouldering.mp4" aria-label="Pang-Yen climbing an indoor bouldering wall"></video><figcaption>Bouldering</figcaption></figure></div>
 <div class="boxes"><div class="widget"><iframe title="My Strava totals this week" height="160" width="300" scrolling="no" loading="lazy" src="https://www.strava.com/athletes/142099331/activity-summary/9380ad535eb75d4914a160d9278897b6d7fd2097"></iframe></div>
 <div class="widget"><iframe title="My latest runs on Strava" height="454" width="300" scrolling="no" loading="lazy" src="https://www.strava.com/athletes/142099331/latest-rides/9380ad535eb75d4914a160d9278897b6d7fd2097"></iframe></div></div>
 </div></section>
