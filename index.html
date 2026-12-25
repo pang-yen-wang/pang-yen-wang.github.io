@@ -43,6 +43,7 @@ figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10
 .boxes{display:grid;gap:20px;justify-items:center}.widget{justify-self:center;max-width:100%;padding:16px;border-radius:10px;background:#fff}.widget iframe{display:block;border:0;max-width:100%}
 .btn.strava{background:#fff;color:#b52a16}.btn.strava:hover{background:#fbe3ea}.btn.strava:focus-visible{outline-color:#fff}
 .strong p{margin-top:10px}.strong h3{font-size:26px}
+.sub{margin-top:44px;font-size:26px}.tools{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.tools li{background:var(--sun);color:var(--plum);border-radius:10px;padding:18px 20px;font-size:16px}.tools b{display:block;font:700 21px/1.15 Gabarito,system-ui,sans-serif;margin-bottom:8px}
 dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{margin:0}
 .cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px}ol{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:28px}
 .yr{display:block;font:700 20px Gabarito,system-ui,sans-serif;color:light-dark(#b52a16,#ff9a80);margin-bottom:4px}.at{font-weight:600;margin:4px 0}
@@ -50,8 +51,8 @@ dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr)
 .vid{margin-top:14px;max-width:400px}.vid video{display:block;width:100%;height:auto;border-radius:10px;background:var(--plum)}
 .links{display:flex;flex-wrap:wrap;gap:12px}.btn.alt{background:var(--plum)}.btn.alt:hover{background:#4a2443}.foot .btn:focus-visible{outline-color:var(--plum)}
 .foot{background:var(--sun);color:var(--plum)}.foot .todo{border-color:var(--plum)}
-@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3:not(.g4){grid-template-columns:minmax(0,1fr)}.me{width:140px}.photo,.photo.big{min-height:150px}}
+@media(max-width:1000px){.tools,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3:not(.g4){grid-template-columns:minmax(0,1fr)}.me{width:140px}.tools{grid-template-columns:minmax(0,1fr)}.photo,.photo.big{min-height:150px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
@@ -77,9 +78,13 @@ dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr)
 <div><h3>Make and purify proteins</h3><p>I grow bacterial and yeast cultures to produce recombinant proteins, then purify them and test how they work.</p></div>
 <div><h3>Improve how the lab works</h3><p>At TU Delft I improved experimental procedures and cut their cost by 30% while keeping the same quality.</p></div>
 <div><h3>Turn data into clear answers</h3><p>I analyse data in Python and explain the results to people from different fields.</p></div></div>
-<dl><div><dt>Protein work</dt><dd>Recombinant expression and purification, FPLC on Äkta systems, SEC, IEC, bioconjugation</dd></div>
-<div><dt>Molecular biology</dt><dd>PCR, DNA modification, plasmid design, transformation</dd></div>
-<div><dt>Analysis</dt><dd>Fluorescence plate assays, SDS-PAGE, agarose gels, Western blotting</dd></div>
+<h3 class="sub">Instruments I have used</h3>
+<ul class="tools">
+<li><b>ÄKTA FPLC system</b>Purifying proteins by size exclusion (SEC) and ion exchange (IEC) chromatography</li>
+<li><b>Optical tweezers</b>Watching the SMARCAL1 protein at work directly, for my master's thesis</li>
+<li><b>Microscopy</b>Collecting data and analysing how enzymes move</li>
+<li><b>Plate-based fluorescence</b>Measuring fluorescence intensity in biochemical assays</li></ul>
+<dl><div><dt>Protein and biochemistry</dt><dd>Recombinant protein expression in bacteria and yeast, purification, bioconjugation, SDS-PAGE, Western blotting, PCR, DNA modification, plasmid design, transformation, agarose gels</dd></div>
 <div><dt>Data and records</dt><dd>Python for analysis, statistics and visualization, eLabJournal, Origin, Adobe Illustrator</dd></div>
 <div><dt>Languages</dt><dd>Mandarin (mother tongue), English (fluent), Dutch (basic)</dd></div></dl></section>
 
