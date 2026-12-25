@@ -81,7 +81,7 @@ dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr)
 <div><h3>Turn data into clear answers</h3><p>I analyse data in Python and explain the results to people from different fields.</p></div></div>
 <h3 class="sub">Instruments I have used</h3>
 <ul class="tools">
-<li class="lead"><b>C-Trap by LUMICKS</b>Combines optical tweezers with fluorescence microscopy, to hold a single molecule and watch in real time how proteins act on it<figure class="trap"><svg id="trap" viewBox="0 0 900 190" role="img" aria-label="Illustration: a DNA molecule is held between two beads. The green CMG moves along it and separates the two strands. One strand stays stretched between the beads, and blue RPA proteins line up on it as a strip. The leading strand passes through CMG and has a free end, so with RPA on it, it curls up into a spot that grows as CMG moves."></svg><figcaption><button type="button" id="trapb">Pause</button><span>Illustration, not lab data. CMG (green) unwinds DNA while RPA (blue) binds both single strands. The stretched strand shows as a strip, and the free leading strand curls up into a growing focus.</span></figcaption></figure></li>
+<li class="lead"><b>C-Trap by LUMICKS</b>Combines optical tweezers with fluorescence microscopy, to hold a single molecule and watch in real time how proteins act on it<figure class="trap"><svg id="trap" viewBox="0 0 900 190" role="img" aria-label="Illustration: a DNA molecule is held between two beads in laser traps. One strand has a break, and CMG, marked with a green dot, starts there and moves to the right, separating the two strands. The unbroken strand stays stretched between the beads, and RPA proteins, marked with blue dots, line up on it as a strip. The broken leading strand passes through CMG and comes out as a free tail. With RPA on it, the tail curls up into a focus that grows and travels with CMG."></svg><figcaption><button type="button" id="trapb">Pause</button><span>Illustration, not lab data. CMG (green dot) unwinds DNA while RPA (blue dots) binds both single strands. The stretched strand shows as a strip, and the free leading strand curls up into a growing focus.</span></figcaption></figure></li>
 <li><b>ÄKTA FPLC system</b>Purifying proteins by size exclusion (SEC) and ion exchange (IEC) chromatography</li>
 <li><b>Optical tweezers</b>Watching the SMARCAL1 protein at work directly, for my master's thesis</li>
 <li><b>Microscopy</b>Collecting data and analysing how enzymes move</li>
@@ -120,11 +120,11 @@ dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr)
 <footer class="band foot" id="contact"><div><div class="head" style="margin:0"><h2>Get in touch</h2><p>If you are hiring, I would like to hear from you.</p><div class="links"><a class="btn" href="mailto:leoleo841017@gmail.com">leoleo841017@gmail.com</a><a class="btn alt" href="https://www.linkedin.com/in/pang-yen-wang">Connect on LinkedIn</a><a class="btn alt" href="files/Pang-Yen-Wang-CV.pdf">See my CV (PDF)</a></div></div></div></footer>
 <script>
 // C-Trap illustration: every frame is worked out from the clock t (seconds), nothing is recorded data.
-{const svg=document.getElementById('trap'),btn=document.getElementById('trapb'),Y=78,RUN=11,LOOP=14.5;
+{const svg=document.getElementById('trap'),btn=document.getElementById('trapb'),Y=130,RUN=11,LOOP=14.5;
 let W=900,fs=15,t=0,last=0,playing=!matchMedia('(prefers-reduced-motion:reduce)').matches,seen=false,raf=0;
 const mix=(a,b,w)=>a+(b-a)*w,ease=v=>{v=Math.min(1,Math.max(0,v));return v*v*(3-2*v)};
 function draw(){
-  const L=70,R=W-70,a=W*.2,end=W-150,x0=a+56,x=mix(x0,end,ease(t/RUN)*.5+Math.min(1,t/RUN)*.5),C=45;
+  const L=70,R=W-70,a=W*.2,end=W-150,x0=a+32,x=mix(x0,end,ease(t/RUN)*.5+Math.min(1,t/RUN)*.5),C=-45;
   const ahead=u=>ease((x+48-u)/26),open=u=>ease((u-a)/22)*ahead(u);
   const helix=u=>9*Math.sin((u-L)/8.5);
   // one strand stays stretched between the beads; the leading strand goes through the ring and is free behind it
@@ -132,18 +132,20 @@ function draw(){
   const line=(f,from,to)=>{let d='';for(let u=from;u<=to;u+=3)d+=(d?'L':'M')+u.toFixed(1)+' '+(Y+f(u)).toFixed(1);return d};
   let rungs='',rpa='',spot='',n=0;
   for(let u=L+4;u<R;u+=6.7)if(u<a||u>x+48)rungs+=`M${u.toFixed(1)} ${(Y+helix(u)).toFixed(1)}V${(Y-helix(u)).toFixed(1)}`;
-  const blob=(X,V,dx,dy,k)=>`<ellipse cx="${(X+(1-k)*dx).toFixed(1)}" cy="${(V+(1-k)*dy).toFixed(1)}" rx="9.5" ry="8" opacity="${k.toFixed(2)}"/>`;
+  const blob=(X,V,dx,dy,k)=>`<ellipse cx="${(X+(1-k)*dx).toFixed(1)}" cy="${(V+(1-k)*dy).toFixed(1)}" rx="9.5" ry="7" opacity="${k.toFixed(2)}"/><circle cx="${(X+(1-k)*dx+2).toFixed(1)}" cy="${(V+(1-k)*dy-6.5).toFixed(1)}" r="3.8" fill="#1f6bff" stroke="none" opacity="${k.toFixed(2)}"/>`;
   const step=W>700?21:W>500?14:9,bound=i=>ease((x-a-28-i*step-(i*37)%14)/34);
   for(let i=0;i<40;i++)n+=bound(i);
-  const rad=5.4*Math.sqrt(n),fx=x-31-rad,fy=Y+C+2;
-  for(let i=0,u=a+30;u<end;u+=21,i++){const k=ease((x-u-14-(i*37)%26)/34);if(k>0)rpa+=blob(u,Y,i%2?26:-22,-46,k)}
-  for(let i=0;i<40;i++){const k=bound(i),q=5.4*Math.sqrt(i);if(k>0)spot+=blob(fx+q*Math.cos(i*2.4),fy+q*Math.sin(i*2.4),i%2?-34:14,52,k)}
+  const rad=5.4*Math.sqrt(n),fx=x-31-rad,fy=Y+C-10-rad*.45;
+  for(let i=0,u=a+30;u<end;u+=21,i++){const k=ease((x-u-14-(i*37)%26)/34);if(k>0)rpa+=blob(u,Y,i%2?26:-22,42,k)}
+  for(let i=0;i<40;i++){const k=bound(i),q=5.4*Math.sqrt(i);if(k>0)spot+=blob(fx+q*Math.cos(i*2.4),fy+q*Math.sin(i*2.4),i%2?-40:-12,-48,k)}
+  // the loose end of the leading strand
+  const tip=`Q${(fx-rad-6).toFixed(1)} ${(fy-2).toFixed(1)} ${(fx-rad*1.1-12).toFixed(1)} ${(fy-rad*.8-16).toFixed(1)}`;
   let coil=`M${(x-20).toFixed(1)} ${Y+C}`;
-  for(let v=0;v<=1;v+=.012){const g=v*Math.PI*2*3.4,q=(rad+11)*(.72+.34*Math.sin(g*2.35));coil+=`L${(fx+q*Math.cos(g)).toFixed(1)} ${(fy+q*Math.sin(g)).toFixed(1)}`}
-  const cone=c=>`<path d="M${c-46} 0Q${c-8} ${Y} ${c-46} 190H${c+46}Q${c+8} ${Y} ${c+46} 0Z" fill="#ff8f7a" opacity=".22"/>`;
+  for(let v=0;v<=1;v+=.012){const g=v*Math.PI*2*3.4,q=rad*1.4*(.72+.34*Math.sin(g*2.35));coil+=`L${(fx+q*Math.cos(g)).toFixed(1)} ${(fy+q*Math.sin(g)).toFixed(1)}`}
+  const cone=c=>`<path d="M${c-46} 0Q${c-8} ${Y} ${c-46} 190H${c+46}Q${c+8} ${Y} ${c+46} 0Z" fill="#ff5a48" opacity=".42"/>`;
   const bead=c=>`<circle cx="${c}" cy="${Y}" r="32" fill="#d9c3d2"/><path d="M${c-20} ${Y-9}a22 22 0 0 1 17-13" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`;
   const fade=Math.min(1,t/.6,(LOOP-t)/.6);
-  svg.innerHTML=cone(42)+cone(W-42)+`<g opacity="${Math.max(0,fade).toFixed(2)}"><path d="${rungs}" stroke="#a98a9f" stroke-width="1.6"/><g fill="none" stroke-width="3.2" stroke-linejoin="round"><path d="${line(low,L,a)}${line(low,x-20,R)}" stroke="#ffcf3f"/><path d="${coil}" stroke="#ffcf3f" stroke-width="2.4"/><path d="${line(top,L,R)}" stroke="#fff1f6"/></g><g fill="#4d9dff" stroke="#21101f" stroke-width="1.5">${rpa}${spot}</g><g fill="#3fcf6a" fill-opacity=".9" stroke="#21101f" stroke-width="1.5"><rect x="${(x-21).toFixed(1)}" y="${Y+C-26}" width="21" height="54" rx="8"/><rect x="${x.toFixed(1)}" y="${Y+C-26}" width="21" height="54" rx="8"/></g><text x="${x.toFixed(1)}" y="${Y+C+31+fs}" text-anchor="middle" fill="#7be89a" font-size="${fs.toFixed(1)}" font-weight="600">CMG</text></g>`+bead(42)+bead(W-42)}
+  svg.innerHTML=cone(42)+cone(W-42)+`<g opacity="${Math.max(0,fade).toFixed(2)}"><path d="${rungs}" stroke="#a98a9f" stroke-width="1.6"/><g fill="none" stroke-width="3.2" stroke-linejoin="round"><path d="${line(low,L,a)}${line(low,x-20,R)}" stroke="#ffcf3f"/><path d="${coil}${tip}" stroke="#ffcf3f" stroke-width="2.4"/><path d="${line(top,L,R)}" stroke="#fff1f6"/></g><g fill="#cfe2ff" stroke="#21101f" stroke-width="1.5">${rpa}${spot}</g><g fill="#b79be0" stroke="#21101f" stroke-width="1.5"><rect x="${(x-21).toFixed(1)}" y="${Y+C-26}" width="21" height="54" rx="8"/><rect x="${x.toFixed(1)}" y="${Y+C-26}" width="21" height="54" rx="8"/></g><circle cx="${(x+19).toFixed(1)}" cy="${Y+C-25}" r="13" fill="#3fe070" opacity=".28"/><circle cx="${(x+19).toFixed(1)}" cy="${Y+C-25}" r="7.5" fill="#3fe070" stroke="#21101f" stroke-width="1.5"/><text x="${(x+36).toFixed(1)}" y="${Y+C-16}" fill="#fbeef6" font-size="${fs.toFixed(1)}" font-weight="600">CMG</text></g>`+bead(42)+bead(W-42)}
 function tick(n){t=(t+Math.min(.1,(n-last)/1000))%LOOP;last=n;draw();raf=requestAnimationFrame(tick)}
 function sync(){btn.textContent=playing?'Pause':'Play';cancelAnimationFrame(raf);if(playing&&seen){last=performance.now();raf=requestAnimationFrame(tick)}}
 function size(){const c=svg.clientWidth||900;W=c>620?900:c>420?600:380;fs=15*W/c;svg.setAttribute('viewBox',`0 0 ${W} 190`);draw()}
