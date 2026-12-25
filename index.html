@@ -20,7 +20,8 @@ a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .hero{background:var(--sun);color:var(--plum);padding-block:12px 0;overflow:hidden}
 nav{display:flex;flex-wrap:wrap;gap:0 22px}
 nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
-.top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;align-items:end;padding-block:clamp(24px,4vw,52px) 28px}
+.me{display:block;width:200px;height:auto;border-radius:50%}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 40px;align-items:center;padding-block:clamp(24px,4vw,52px) 28px}
 .top p{font-size:19px;margin-top:14px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:8px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
 .btn:hover{background:#b52a16}
@@ -47,14 +48,14 @@ dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr)
 .yr{display:block;font:700 20px Gabarito,system-ui,sans-serif;color:light-dark(#b52a16,#ff9a80);margin-bottom:4px}.at{font-weight:600;margin:4px 0}
 .links{display:flex;flex-wrap:wrap;gap:12px}.btn.alt{background:var(--plum)}.btn.alt:hover{background:#4a2443}.foot .btn:focus-visible{outline-color:var(--plum)}
 .foot{background:var(--sun);color:var(--plum)}.foot .todo{border-color:var(--plum)}
-@media(max-width:700px){.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3{grid-template-columns:minmax(0,1fr)}.photo,.photo.big{min-height:150px}}
+@media(max-width:700px){.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3{grid-template-columns:minmax(0,1fr)}.me{width:140px}.photo,.photo.big{min-height:150px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
 <header class="hero"><div class="band" style="padding-block:0">
 <nav aria-label="Sections"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#baking">Baking</a><a href="#workouts">Workouts</a><a href="#contact">Contact</a></nav>
-<div class="top"><div><h1>Hi, I'm <span style="white-space:nowrap">Pang-Yen Wang</span></h1><p>I'm a biochemist in the Netherlands with more than six years of hands-on lab experience.</p></div>
-<p>I'm looking for a biochemistry job, ideally in applied R&amp;D for food or microbial biotechnology. Outside the lab I cook, bake, run and boulder.</p></div></div>
+<div class="top"><img class="me" src="photos/pang-yen.jpg" width="396" height="396" alt="Pang-Yen Wang, smiling, with short black hair and glasses"><div><h1>Hi, I'm <span style="white-space:nowrap">Pang-Yen Wang</span></h1><p>I'm a biochemist in the Netherlands with more than six years of hands-on lab experience.</p>
+<p>I'm looking for a biochemistry job, ideally in applied R&amp;D for food or microbial biotechnology. Outside the lab I cook, bake, run and boulder.</p></div></div></div>
 <svg class="scene" viewBox="0 0 1200 400" role="img" aria-label="A kitchen counter with a lab flask, a steaming pot, a loaf of bread and a running shoe">
 <defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#ffcf3f"/><stop offset="1" stop-color="#ffab3d"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#e79a45"/><stop offset="1" stop-color="#b8602a"/></linearGradient><linearGradient id="p" x2="1"><stop stop-color="#f0563c"/><stop offset="1" stop-color="#a92413"/></linearGradient><linearGradient id="k" x2="1"><stop stop-color="#6a3a62"/><stop offset="1" stop-color="#2d1329"/></linearGradient></defs>
 <path fill="url(#w)" d="M0 0h1200v400H0z"/>
