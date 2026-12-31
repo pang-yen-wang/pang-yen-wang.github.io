@@ -47,13 +47,13 @@ figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10
 dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{margin:0}
 .cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px}ol{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:28px}
 .yr{display:block;font:700 20px Gabarito,system-ui,sans-serif;color:light-dark(#b52a16,#ff9a80);margin-bottom:4px}.at{font-weight:600;margin:4px 0}
-.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(5,minmax(0,1fr))}
 .vid{margin-top:14px;max-width:400px}.vid video{display:block;width:100%;height:auto;border-radius:10px;background:var(--plum)}
 .trap{margin:18px 0 0}.trap svg{display:block;width:100%;height:auto;border-radius:8px;background:#21101f}.trap figcaption{display:flex;align-items:center;gap:10px 16px;margin-top:12px}.trap button{flex:none;min-width:88px;min-height:44px;padding:8px 18px;border:0;border-radius:8px;background:#fff;color:#b52a16;font:600 16px Figtree,system-ui,sans-serif;cursor:pointer}.trap button:focus-visible{outline:3px solid #fff;outline-offset:3px}@media(max-width:560px){.trap figcaption{flex-direction:column;align-items:flex-start}}
 .links{display:flex;flex-wrap:wrap;gap:12px}.btn.alt{background:var(--plum)}.btn.alt:hover{background:#4a2443}.foot .btn:focus-visible{outline-color:var(--plum)}
 .foot{background:var(--sun);color:var(--plum)}.foot .todo{border-color:var(--plum)}
-@media(max-width:1000px){.tools,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3:not(.g4){grid-template-columns:minmax(0,1fr)}.me{width:140px}.tools{grid-template-columns:minmax(0,1fr)}.photo,.photo.big{min-height:150px}}
+@media(max-width:1000px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.g4{grid-template-columns:repeat(6,minmax(0,1fr))}.g4 figure{grid-column:span 2}.g4 figure:nth-child(n+4){grid-column:span 3}}
+@media(max-width:700px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g4 figure,.g4 figure:nth-child(n+4){grid-column:auto}.g4 figure:last-child{grid-column:1/-1}.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3:not(.g4){grid-template-columns:minmax(0,1fr)}.me{width:140px}.tools{grid-template-columns:minmax(0,1fr)}.photo,.photo.big{min-height:150px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
@@ -107,7 +107,8 @@ dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr)
 <div class="g3 g4"><figure><img src="photos/sourdough.jpg" width="1150" height="1000" alt="A round, dark sourdough loaf with a cracked crust, resting on a blue and white checked cloth"><figcaption>Sourdough bread</figcaption></figure>
 <figure><img src="photos/cake.jpg" width="1150" height="1000" alt="A round chocolate cake covered in golden flaked almonds, on a baking tin base"><figcaption>Kladdkaka</figcaption></figure>
 <figure><img src="photos/sesame-bake.jpg" width="1150" height="1000" alt="A round golden pumpkin cake covered in sesame seeds, on a steel serving plate"><figcaption>Kolokythopita</figcaption></figure>
-<figure><img src="photos/banana-bread.jpg" width="1150" height="1000" loading="lazy" alt="A loaf of banana bread with a split crust, resting on a blue and white checked cloth"><figcaption>Banana bread</figcaption></figure></div></section>
+<figure><img src="photos/banana-bread.jpg" width="1150" height="1000" loading="lazy" alt="A loaf of banana bread with a split crust, resting on a blue and white checked cloth"><figcaption>Banana bread</figcaption></figure>
+<figure><img src="photos/sbrisolona.jpg" width="1150" height="1000" loading="lazy" alt="A round golden almond tart with a crumbly, sugared top and whole almonds, on baking paper"><figcaption>Sbrisolona</figcaption></figure></div></section>
 
 <section class="band train" id="workouts"><div class="g2"><div class="head"><h2>Workouts</h2><p>I run, boulder and enjoy endurance sports. I record my training on Strava.</p>
 <div><a class="btn strava" href="https://www.strava.com/athletes/142099331">See all my activities on Strava</a></div>
