@@ -1,67 +1,100 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Pang-Yen Wang</title>
-<meta name="description" content="Pang-Yen Wang, biochemist in the Netherlands, looking for a biochemistry job, ideally in food or microbial biotechnology.">
-<meta name="claude:search" content="A biochemist's personal website for employers, with work skills, experience, education, cooking, baking and running, plus contact links. A bright yellow page with an illustrated counter holding a flask, a pot, bread and a running shoe. An online CV and portfolio.">
+<title>Pang-Yen Wang, biochemist</title>
+<meta name="description" content="Biochemist in the Netherlands with 6+ years in the lab: recombinant proteins, purification, single-molecule methods and Python. Looking for a biochemistry job, ideally in food or microbial biotechnology.">
+<meta property="og:type" content="profile"><meta property="og:title" content="Pang-Yen Wang, biochemist"><meta property="og:description" content="Biochemist in the Netherlands with 6+ years in the lab: recombinant proteins, purification, single-molecule methods and Python. Looking for a biochemistry job, ideally in food or microbial biotechnology."><meta property="og:url" content="https://pang-yen-wang.github.io/"><meta property="og:image" content="https://pang-yen-wang.github.io/photos/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232d1329'/%3E%3Cpath d='M13 6v7L6 25q-1 2 1 2h18q2 0 1-2l-7-12V6z' fill='%23ffcf3f'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Figtree:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#21101f);--ink:light-dark(#2d1329,#fbeef6);--soft:light-dark(#fbe3ea,#3b1d36);--line:light-dark(#a0768f,#a98a9f);--sun:#ffcf3f;--plum:#2d1329;--red:#d9361f}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a0c18);--ink:light-dark(#2d1329,#fbeef6);--soft:light-dark(#fbe3ea,#33182e);--line:light-dark(#a0768f,#a98a9f);--sun:#ffcf3f;--plum:#2d1329;--red:#d9361f}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(40px,6vw,52px)}h2{font-size:clamp(32px,4.5vw,44px)}h3{font-size:22px}
-p{margin:0;max-width:62ch}a{color:inherit}
-a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.band{padding:clamp(40px,6vw,80px) max(20px,calc((100% - 1160px)/2))}
-.draft{background:var(--plum);color:#fff;font-size:15px;padding-block:10px}
-.hero{background:var(--sun);color:var(--plum);padding-block:12px 0;overflow:hidden}
-nav{display:flex;flex-wrap:wrap;gap:0 22px}
-nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
-.me{display:block;width:200px;height:auto;border-radius:50%}
-.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 40px;align-items:center;padding-block:clamp(24px,4vw,52px) 28px}
-.top p{font-size:19px;margin-top:14px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:8px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
-.btn:hover{background:#b52a16}
-.scene{display:block;width:100%;height:auto}
-.head{display:grid;gap:14px;margin-bottom:30px}
-.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;align-items:center}
-.todo{border:2px dashed var(--line);border-radius:10px;padding:20px}
-.todo b{display:block;font-size:15px;margin-bottom:6px}
-.todo h3{margin-bottom:8px}
-.hero .todo{border-color:var(--plum);padding:14px 18px}
+h1{font-size:clamp(42px,6vw,64px)}h2{font-size:clamp(32px,4.5vw,44px)}h3{font-size:23px}
+p{margin:0;max-width:62ch}a{color:inherit}ul,ol{list-style:none;margin:0;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(20px,calc((100% - 1160px)/2))}
 .soft{background:var(--soft)}
-.photo{display:flex;align-items:end;min-height:230px}
-.photo.big{min-height:300px}
-.train{background:var(--red);color:#fff}
-.train .todo{border-color:#fff;min-height:280px;display:grid;align-content:center}
-.train .head{margin:0}
-figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10px}figcaption{margin-top:10px;font-weight:600}
-.boxes{display:grid;gap:20px;justify-items:center}.widget{justify-self:center;max-width:100%;padding:16px;border-radius:10px;background:#fff}.widget iframe{display:block;border:0;max-width:100%}
-.btn.strava{background:#fff;color:#b52a16}.btn.strava:hover{background:#fbe3ea}.btn.strava:focus-visible{outline-color:#fff}
-.strong p{margin-top:10px}.strong h3{font-size:26px}
-.sub{margin-top:44px;font-size:26px}.tools{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.tools li{background:var(--sun);color:var(--plum);border-radius:10px;padding:18px 20px;font-size:16px}.tools .lead{grid-column:1/-1;background:var(--red);color:#fff;font-size:18px;padding:24px 26px}.tools b{display:block;font:700 21px/1.15 Gabarito,system-ui,sans-serif;margin-bottom:8px}.tools .lead b{font-size:28px}
-dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{margin:0}
-.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px}ol{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:28px}
+.hero{background:var(--plum);color:#fff}
+.hero .band{padding-block:10px 0}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 56px;align-items:center;padding-block:clamp(22px,4vw,48px) 22px}
+.role{font:700 clamp(24px,3vw,32px)/1.15 Gabarito,system-ui,sans-serif;color:var(--sun);margin-top:10px}
+.top .say{font-size:20px;margin-top:16px;max-width:54ch}
+.me{display:block;width:220px;height:auto;border-radius:50%;border:6px solid var(--sun)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:8px 22px;border-radius:8px;background:var(--sun);color:var(--plum);font-weight:600;text-decoration:none}.btn:hover{background:#ffe28a}
+.btn.alt{background:#fff;color:var(--plum)}.btn.alt:hover{background:#fbe3ea}
+.trap{margin:0}.trap svg{display:block;width:100%;height:auto}
+.trap figcaption{display:flex;align-items:center;gap:10px 18px;padding:4px max(20px,calc((100% - 1160px)/2)) 22px;font-size:15px;color:#ecd9e6}
+.trap button{flex:none;min-width:84px;min-height:44px;padding:6px 16px;border:2px solid #ecd9e6;border-radius:8px;background:none;color:#fff;font:600 15px Figtree,system-ui,sans-serif;cursor:pointer}.trap figcaption span{max-width:95ch}
+.facts{background:var(--sun);color:var(--plum);padding-block:30px}.facts ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px}
+.facts b{display:block;font:700 clamp(28px,3.4vw,38px)/1.05 Gabarito,system-ui,sans-serif;margin-bottom:6px}.facts li{line-height:1.4}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:30px}.g3 h3{font-size:26px}.g3 p{margin-top:10px}
+.tools{margin-top:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.tools li{background:var(--bg);border-radius:10px;padding:20px;font-size:16px}.tools .lead{grid-column:1/-1;background:var(--red);color:#fff;font-size:18px;padding:24px 26px}.tools b{display:block;font:700 21px/1.15 Gabarito,system-ui,sans-serif;margin-bottom:8px}.tools .lead b{font-size:28px}
+.tech{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px;margin-top:44px}.tech li{padding:7px 0;border-top:1px solid var(--line);line-height:1.4}.tech h3{margin-bottom:12px}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px 56px}ol{margin-top:28px;display:grid;gap:28px}
 .yr{display:block;font:700 20px Gabarito,system-ui,sans-serif;color:light-dark(#b52a16,#ff9a80);margin-bottom:4px}.at{font-weight:600;margin:4px 0}
-.g4{grid-template-columns:repeat(5,minmax(0,1fr))}
-.vid{margin-top:14px;max-width:400px}.vid video{display:block;width:100%;height:auto;border-radius:10px;background:var(--plum)}
-.trap{margin:18px 0 0}.trap svg{display:block;width:100%;height:auto;border-radius:8px;background:#21101f}.trap figcaption{display:flex;align-items:center;gap:10px 16px;margin-top:12px}.trap button{flex:none;min-width:88px;min-height:44px;padding:8px 18px;border:0;border-radius:8px;background:#fff;color:#b52a16;font:600 16px Figtree,system-ui,sans-serif;cursor:pointer}.trap button:focus-visible{outline:3px solid #fff;outline-offset:3px}@media(max-width:560px){.trap figcaption{flex-direction:column;align-items:flex-start}}
-.links{display:flex;flex-wrap:wrap;gap:12px}.btn.alt{background:var(--plum)}.btn.alt:hover{background:#4a2443}.foot .btn:focus-visible{outline-color:var(--plum)}
-.foot{background:var(--sun);color:var(--plum)}.foot .todo{border-color:var(--plum)}
-@media(max-width:1000px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.g4{grid-template-columns:repeat(6,minmax(0,1fr))}.g4 figure{grid-column:span 2}.g4 figure:nth-child(n+4){grid-column:span 3}}
-@media(max-width:700px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g4 figure,.g4 figure:nth-child(n+4){grid-column:auto}.g4 figure:last-child{grid-column:1/-1}.cols,dl div{grid-template-columns:minmax(0,1fr)}.top,.g2,.g3:not(.g4){grid-template-columns:minmax(0,1fr)}.me{width:140px}.tools{grid-template-columns:minmax(0,1fr)}.photo,.photo.big{min-height:150px}}
+.paper{margin-top:40px;background:var(--soft);border-radius:10px;padding:22px 24px}.paper p{margin-top:10px}.paper a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.out{background:var(--sun);color:var(--plum);padding-bottom:0}.out p{margin-top:12px;font-size:19px}.scenebox{background:linear-gradient(#ffcf3f,#ffb241 80%,#fbe3ea 80% 83.5%,#f3b9c9 83.5%)}.scene{display:block;width:100%;max-width:1160px;height:auto;margin:auto}
+.food{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 20px;margin-top:28px}
+figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10px}figcaption{margin-top:10px;font-weight:600}.trap figcaption{margin:0;font-weight:400}
+.train{background:var(--red);color:#fff}.move{display:grid;grid-template-columns:minmax(0,1fr) 290px 332px;gap:28px 40px;align-items:start}.move .btn{margin:22px 0}.move p{margin-top:12px}
+.vid video{display:block;width:100%;height:auto;border-radius:10px;background:var(--plum)}
+.widget{width:fit-content;max-width:100%;padding:16px;border-radius:10px;background:#fff}.widget iframe{display:block;border:0;max-width:100%}
+.foot{background:var(--plum);color:#fff}.foot p{margin-top:12px;font-size:19px}
+@media(max-width:1000px){.tools,.tech,.facts ul{grid-template-columns:repeat(2,minmax(0,1fr))}.move{grid-template-columns:repeat(2,minmax(0,1fr))}.move>:first-child{grid-column:1/-1}}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.me{width:128px;border-width:4px;grid-row:1}.g3,.cols,.tools,.move{grid-template-columns:minmax(0,1fr)}.food{grid-template-columns:repeat(2,minmax(0,1fr))}.trap figcaption{align-items:flex-start}nav{gap:0 12px;font-size:15px}.top .say{font-size:18px}}
+@media(max-width:480px){.tech{grid-template-columns:minmax(0,1fr)}.links .btn{flex:1 1 auto;justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
+<header class="hero"><div class="band">
+<nav aria-label="Sections"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#outside">Outside the lab</a><a href="#contact">Contact</a></nav>
+<div class="top"><div><h1>Pang-Yen Wang</h1><p class="role">Biochemist in the Netherlands</p>
+<p class="say">I grow bacteria and yeast to produce proteins, purify them, and measure how they work. I'm looking for a biochemistry job, ideally in food or microbial biotechnology.</p>
+<div class="links"><a class="btn" href="files/Pang-Yen-Wang-CV.pdf">See my CV (PDF)</a><a class="btn alt" href="mailto:leoleo841017@gmail.com">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/pang-yen-wang">LinkedIn</a></div></div>
+<img class="me" src="photos/pang-yen.jpg" width="396" height="396" alt="Pang-Yen Wang, smiling, with short black hair and glasses"></div></div>
+<figure class="trap"><svg id="trap" viewBox="0 0 900 190" role="img" aria-label="Illustration: a DNA molecule is held between two beads in laser traps. One strand has a break, and CMG, marked with a green dot, starts there and moves to the right, separating the two strands. The unbroken strand stays stretched between the beads, and RPA proteins, marked with blue dots, line up on it as a strip. The broken leading strand passes through CMG and comes out as a free tail. With RPA on it, the tail curls up into a focus that grows and travels with CMG."></svg><figcaption><button type="button" id="trapb">Pause</button><span>The kind of experiment I work with: DNA held by lasers while CMG (green dot) unwinds it and RPA (blue dots) binds the single strands. Illustration, not lab data.</span></figcaption></figure></header>
 
-<header class="hero"><div class="band" style="padding-block:0">
-<nav aria-label="Sections"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#cooking">Cooking</a><a href="#baking">Baking</a><a href="#workouts">Workouts</a><a href="#contact">Contact</a></nav>
-<div class="top"><img class="me" src="photos/pang-yen.jpg" width="396" height="396" alt="Pang-Yen Wang, smiling, with short black hair and glasses"><div><h1>Hi, I'm <span style="white-space:nowrap">Pang-Yen Wang</span></h1><p>I'm a biochemist in the Netherlands with more than six years of hands-on lab experience.</p>
-<p>I'm looking for a biochemistry job, ideally in food or microbial biotechnology. Outside the lab I cook, bake, run and boulder.</p></div></div></div>
-<svg class="scene" viewBox="0 0 1200 400" role="img" aria-label="A kitchen counter with a lab flask, a steaming pot, a loaf of bread and a running shoe">
+<main>
+<section class="band facts" aria-label="Key facts"><ul>
+<li><b>6+ years</b>of hands-on lab work</li>
+<li><b>30% cheaper</b>experiments at the same quality, after I improved the procedures at TU Delft</li>
+<li><b>PhD</b>in Bionanoscience, TU Delft, <span style="white-space:nowrap">2022–2026</span></li>
+<li><b>Published</b>in Nucleic Acids Research, 2019</li></ul></section>
+
+<section class="band" id="skills"><h2>What I can do for your team</h2>
+<div class="g3">
+<div><h3>Make and purify proteins</h3><p>I produce recombinant proteins in bacteria and yeast, purify them and test how they work. I also know the principles of fermentation.</p></div>
+<div><h3>Keep the lab running well</h3><p>I solve problems in complex experiments, keep detailed records and protocols, and have guided a Master's student from their first day to independent research.</p></div>
+<div><h3>Turn data into clear answers</h3><p>I analyse data in Python and explain the results to people from different fields.</p></div></div></section>
+
+<section class="band soft" id="instruments"><h2>Instruments and techniques</h2>
+<ul class="tools">
+<li class="lead"><b>C-Trap by LUMICKS</b>Combines optical tweezers with fluorescence microscopy, to hold a single molecule and watch in real time how proteins act on it. The animation at the top of this page shows this kind of experiment.</li>
+<li><b>ÄKTA FPLC system</b>Purifying proteins by size exclusion (SEC) and ion exchange (IEC) chromatography</li>
+<li><b>Optical tweezers</b>Watching the SMARCAL1 protein at work directly, for my master's thesis</li>
+<li><b>Microscopy</b>Collecting data and analysing how enzymes move. Also tethered particle motion (TPM): tracking a tiny bead tied to a DNA molecule, to see how proteins change the DNA</li>
+<li><b>Fluorescence plates and gels</b>Measuring fluorescence intensity in plate-based biochemical assays. Also the Typhoon laser scanner, for fluorescence imaging of gels</li></ul>
+<div class="tech"><div><h3>Proteins</h3><ul><li>Expression in bacteria and yeast</li><li>Purification</li><li>SEC and IEC chromatography</li><li>Bioconjugation</li></ul></div>
+<div><h3>DNA and gels</h3><ul><li>PCR and DNA modification</li><li>Plasmid design and transformation</li><li>SDS-PAGE and agarose gels</li><li>Western blotting</li></ul></div>
+<div><h3>Data and records</h3><ul><li>Python: analysis, statistics, charts</li><li>eLabJournal</li><li>Origin</li><li>Adobe Illustrator</li></ul></div>
+<div><h3>Languages</h3><ul><li>English: fluent</li><li>Mandarin: mother tongue</li><li>Dutch: basic</li></ul></div></div></section>
+
+<section class="band" id="experience"><div class="cols"><div><h2>Experience</h2><ol><li><span class="yr">2026</span><div><h3>Biochemical researcher</h3><p class="at">Kavli Institute of Nanoscience, TU Delft</p><p>I expressed and purified proteins to study the motor proteins involved in protein metabolism and genome stability. I mentored a Master's student from their first day to independent research, and we built Python analysis pipelines together.</p></div></li>
+<li><span class="yr">2022</span><div><h3>Project manager</h3><p class="at">GeoNano Environment Technology, Inc.</p><p>I led sampling plans for sites that might be contaminated, coordinated teams from several fields, and analysed soil and water samples for client reports.</p></div></li>
+<li><span class="yr">2020</span><div><h3>Research intern</h3><p class="at">Department of Chemistry, National Taiwan University</p><p>I designed and built biochemical substrates for new assays, and presented results at the annual meeting of the Molecular Biology Society of Japan.</p></div></li>
+<li><span class="yr">2018</span><div><h3>Undergraduate researcher</h3><p class="at">Department of Chemistry, National Taiwan University</p><p>I collected microscopy data and analysed how enzymes move. The work led to a published paper.</p></div></li></ol></div>
+<div><h2>Education</h2><ol><li><span class="yr">2022–2026</span><div><h3>PhD in Applied Science, Bionanoscience</h3><p class="at">Delft University of Technology</p><p>Thesis: Unraveling the mechanisms of some AAA+ ATPases through optical tweezers</p></div></li>
+<li><span class="yr">2018–2020</span><div><h3>Master of Science in Chemistry</h3><p class="at">National Taiwan University</p><p>Thesis: Direct observation of SMARCAL1-mediated mechanism using optical tweezers</p></div></li>
+<li><span class="yr">2014–2018</span><div><h3>Bachelor of Science in Agricultural Chemistry</h3><p class="at">National Taiwan University</p></div></li></ol>
+<div class="paper"><h3>Publication</h3><p>A 5′→3′ strand exchange polarity is intrinsic to RecA nucleoprotein filaments. Nucleic Acids Research, 2019.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6547424">Read the paper</a></div></div></div></section>
+
+<section id="outside"><div class="band out"><h2>Outside the lab</h2><p>I cook, bake, run and boulder.</p></div><div class="scenebox"><svg class="scene" viewBox="0 0 1200 400" role="img" aria-label="A kitchen counter with a lab flask, a steaming pot, a loaf of bread and a running shoe">
 <defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#ffcf3f"/><stop offset="1" stop-color="#ffab3d"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#e79a45"/><stop offset="1" stop-color="#b8602a"/></linearGradient><linearGradient id="p" x2="1"><stop stop-color="#f0563c"/><stop offset="1" stop-color="#a92413"/></linearGradient><linearGradient id="k" x2="1"><stop stop-color="#6a3a62"/><stop offset="1" stop-color="#2d1329"/></linearGradient></defs>
 <path fill="url(#w)" d="M0 0h1200v400H0z"/>
 <circle cx="600" cy="230" r="205" fill="#ffe28a"/>
@@ -71,58 +104,25 @@ dl{margin:36px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr)
 <g><path d="M480 130q-22-26 0-52t0-52M535 118q-22-26 0-52t0-52M590 130q-22-26 0-52t0-52" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/><path d="M402 218h40v20h-40zM628 218h40v20h-40z" fill="#7d1a0d"/><path d="M430 190h210v126q0 32-32 32H462q-32 0-32-32z" fill="url(#p)"/><path d="M448 208h14v110h-14z" fill="#ff9a80" opacity=".8"/><rect x="418" y="172" width="234" height="22" rx="11" fill="#7d1a0d"/><path d="M440 172q95-50 190 0z" fill="#d9361f"/><circle cx="535" cy="142" r="12" fill="#2d1329"/></g>
 <g><rect x="660" y="330" width="295" height="18" rx="9" fill="#8c4a22"/><path d="M682 330q-22-108 124-112t126 112z" fill="url(#b)"/><path d="M705 262q40-36 98-37" fill="none" stroke="#ffd08a" stroke-width="7" stroke-linecap="round"/><g fill="#ffe0a8"><path d="M742 292q-6-32 20-56 10 26-20 56zM802 290q-6-34 18-62 14 30-18 62zM862 296q-6-30 14-54 16 24-14 54z"/></g></g>
 <g><path d="M958 322q-6-46 6-84 26 14 56-6l62 52q44 8 54 38z" fill="url(#k)"/><path d="M1020 232l62 52-20 16-56-50z" fill="#f3b9c9"/><path d="M1032 260l18-14M1048 274l18-14M1064 288l18-12" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M966 300q50 6 74-34" fill="none" stroke="#ffcf3f" stroke-width="9" stroke-linecap="round"/><path d="M952 320h188q8 28-20 28H968q-18 0-16-28z" fill="#fff"/><path d="M954 336h184q-4 12-18 12H968q-12 0-14-12z" fill="#d9361f"/></g>
-</svg></header>
-
-<main>
-<section class="band" id="skills"><div class="head"><h2>What I can do for your team</h2></div>
-<div class="g3 strong">
-<div><h3>Make and purify proteins</h3><p>I grow bacterial and yeast cultures to produce recombinant proteins, then purify them and test how they work.</p></div>
-<div><h3>Improve how the lab works</h3><p>At TU Delft I improved experimental procedures and cut their cost by 30% while keeping the same quality.</p></div>
-<div><h3>Turn data into clear answers</h3><p>I analyse data in Python and explain the results to people from different fields.</p></div></div>
-<h3 class="sub">Instruments I have used</h3>
-<ul class="tools">
-<li class="lead"><b>C-Trap by LUMICKS</b>Combines optical tweezers with fluorescence microscopy, to hold a single molecule and watch in real time how proteins act on it<figure class="trap"><svg id="trap" viewBox="0 0 900 190" role="img" aria-label="Illustration: a DNA molecule is held between two beads in laser traps. One strand has a break, and CMG, marked with a green dot, starts there and moves to the right, separating the two strands. The unbroken strand stays stretched between the beads, and RPA proteins, marked with blue dots, line up on it as a strip. The broken leading strand passes through CMG and comes out as a free tail. With RPA on it, the tail curls up into a focus that grows and travels with CMG."></svg><figcaption><button type="button" id="trapb">Pause</button><span>Illustration, not lab data. CMG (green dot) unwinds DNA while RPA (blue dots) binds both single strands. The stretched strand shows as a strip, and the free leading strand curls up into a growing focus.</span></figcaption></figure></li>
-<li><b>ÄKTA FPLC system</b>Purifying proteins by size exclusion (SEC) and ion exchange (IEC) chromatography</li>
-<li><b>Optical tweezers</b>Watching the SMARCAL1 protein at work directly, for my master's thesis</li>
-<li><b>Microscopy</b>Collecting data and analysing how enzymes move. Also tethered particle motion (TPM): tracking a tiny bead tied to a DNA molecule, to see how proteins change the DNA</li>
-<li><b>Fluorescence plates and gels</b>Measuring fluorescence intensity in plate-based biochemical assays. Also the Typhoon laser scanner, for fluorescence imaging of gels</li></ul>
-<dl><div><dt>Protein and biochemistry</dt><dd>Recombinant protein expression in bacteria and yeast, purification, bioconjugation, SDS-PAGE, Western blotting, PCR, DNA modification, plasmid design, transformation, agarose gels</dd></div>
-<div><dt>Data and records</dt><dd>Python for analysis, statistics and visualization, eLabJournal, Origin, Adobe Illustrator</dd></div>
-<div><dt>Languages</dt><dd>Mandarin (mother tongue), English (fluent), Dutch (basic)</dd></div></dl></section>
-
-<section class="band soft" id="experience"><div class="cols"><div><h2>Experience</h2><ol><li><span class="yr">2026</span><div><h3>Biochemical researcher</h3><p class="at">Kavli Institute of Nanoscience, TU Delft</p><p>I studied the motor proteins involved in protein metabolism and genome stability. I also mentored a Master's student from their first day to independent research, and we built Python analysis pipelines together.</p></div></li>
-<li><span class="yr">2022</span><div><h3>Project manager</h3><p class="at">GeoNano Environment Technology, Inc.</p><p>I led sampling plans for sites that might be contaminated, coordinated teams from several fields, and analysed soil and water samples for client reports.</p></div></li>
-<li><span class="yr">2020</span><div><h3>Research intern</h3><p class="at">Department of Chemistry, National Taiwan University</p><p>I designed and built biochemical substrates for new assays, and presented results at the annual meeting of the Molecular Biology Society of Japan.</p></div></li>
-<li><span class="yr">2018</span><div><h3>Undergraduate researcher</h3><p class="at">Department of Chemistry, National Taiwan University</p><p>I collected microscopy data and analysed how enzymes move. The work led to a paper in Nucleic Acids Research (2019): <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6547424">read the paper</a>.</p></div></li></ol></div>
-<div><h2>Education</h2><ol><li><span class="yr">2022–2026</span><div><h3>PhD in Applied Science, Bionanoscience</h3><p class="at">Delft University of Technology</p><p>Thesis: Unraveling the mechanisms of some AAA+ ATPases through optical tweezers</p></div></li>
-<li><span class="yr">2018–2020</span><div><h3>Master of Science in Chemistry</h3><p class="at">National Taiwan University</p><p>Thesis: Direct observation of SMARCAL1-mediated mechanism using optical tweezers</p></div></li>
-<li><span class="yr">2014–2018</span><div><h3>Bachelor of Science in Agricultural Chemistry</h3><p class="at">National Taiwan University</p></div></li></ol></div></div></section>
-
-<section class="band" id="cooking"><div class="head"><h2>Cooking</h2><p>Dishes I make at home.</p></div>
-<div class="g3"><figure><img src="photos/carbonara.jpg" width="1150" height="1000" loading="lazy" alt="Spaghetti with crisp browned pork and grated cheese in a wide grey bowl"><figcaption>Carbonara</figcaption></figure>
+</svg></div>
+<div class="band" id="food"><h2>Cooking and baking</h2><div class="food"><figure><img src="photos/carbonara.jpg" width="1150" height="1000" loading="lazy" alt="Spaghetti with crisp browned pork and grated cheese in a wide grey bowl"><figcaption>Carbonara</figcaption></figure>
 <figure><img src="photos/beef-noodles.jpg" width="1150" height="1000" loading="lazy" alt="A white bowl filled with sliced beef, carrot, radish and spring onion"><figcaption>Taiwanese beef noodles</figcaption></figure>
-<figure><img src="photos/cacio-e-pepe.jpg" width="1150" height="1000" loading="lazy" alt="Thick pasta with black pepper and grated cheese on a white plate"><figcaption>Cacio e pepe</figcaption></figure></div></section>
-
-<section class="band soft" id="baking"><div class="head"><h2>Baking</h2><p>I bake sourdough bread and cakes.</p></div>
-<div class="g3 g4"><figure><img src="photos/sourdough.jpg" width="1150" height="1000" alt="A round, dark sourdough loaf with a cracked crust, resting on a blue and white checked cloth"><figcaption>Sourdough bread</figcaption></figure>
-<figure><img src="photos/cake.jpg" width="1150" height="1000" alt="A round chocolate cake covered in golden flaked almonds, on a baking tin base"><figcaption>Kladdkaka</figcaption></figure>
-<figure><img src="photos/sesame-bake.jpg" width="1150" height="1000" alt="A round golden pumpkin cake covered in sesame seeds, on a steel serving plate"><figcaption>Kolokythopita</figcaption></figure>
+<figure><img src="photos/cacio-e-pepe.jpg" width="1150" height="1000" loading="lazy" alt="Thick pasta with black pepper and grated cheese on a white plate"><figcaption>Cacio e pepe</figcaption></figure>
+<figure><img src="photos/sourdough.jpg" width="1150" height="1000" loading="lazy" alt="A round, dark sourdough loaf with a cracked crust, resting on a blue and white checked cloth"><figcaption>Sourdough bread</figcaption></figure>
+<figure><img src="photos/cake.jpg" width="1150" height="1000" loading="lazy" alt="A round chocolate cake covered in golden flaked almonds, on a baking tin base"><figcaption>Kladdkaka</figcaption></figure>
+<figure><img src="photos/sesame-bake.jpg" width="1150" height="1000" loading="lazy" alt="A round golden pumpkin cake covered in sesame seeds, on a steel serving plate"><figcaption>Kolokythopita</figcaption></figure>
 <figure><img src="photos/banana-bread.jpg" width="1150" height="1000" loading="lazy" alt="A loaf of banana bread with a split crust, resting on a blue and white checked cloth"><figcaption>Banana bread</figcaption></figure>
-<figure><img src="photos/sbrisolona.jpg" width="1150" height="1000" loading="lazy" alt="A round golden almond tart with a crumbly, sugared top and whole almonds, on baking paper"><figcaption>Sbrisolona</figcaption></figure></div></section>
-
-<section class="band train" id="workouts"><div class="g2"><div class="head"><h2>Workouts</h2><p>I run, boulder and enjoy endurance sports. I record my training on Strava.</p>
-<div><a class="btn strava" href="https://www.strava.com/athletes/142099331">See all my activities on Strava</a></div>
-<figure class="vid"><video controls muted playsinline preload="none" poster="photos/bouldering.jpg" width="720" height="1050" src="videos/bouldering.mp4" aria-label="Pang-Yen climbing an indoor bouldering wall"></video><figcaption>Bouldering</figcaption></figure></div>
-<div class="boxes"><div class="widget"><iframe title="My Strava totals this week" height="160" width="300" scrolling="no" loading="lazy" src="https://www.strava.com/athletes/142099331/activity-summary/9380ad535eb75d4914a160d9278897b6d7fd2097"></iframe></div>
-<div class="widget"><iframe title="My latest runs on Strava" height="454" width="300" scrolling="no" loading="lazy" src="https://www.strava.com/athletes/142099331/latest-rides/9380ad535eb75d4914a160d9278897b6d7fd2097"></iframe></div></div>
-</div></section>
+<figure><img src="photos/sbrisolona.jpg" width="1150" height="1000" loading="lazy" alt="A round golden almond tart with a crumbly, sugared top and whole almonds, on baking paper"><figcaption>Sbrisolona</figcaption></figure></div></div>
+<div class="band train" id="workouts"><div class="move"><div><h2>Workouts</h2><p>I run, boulder and enjoy endurance sports. I record my training on Strava.</p><a class="btn alt" href="https://www.strava.com/athletes/142099331">See all my activities on Strava</a><div class="widget"><iframe title="My Strava totals this week" height="160" width="300" scrolling="no" loading="lazy" src="https://www.strava.com/athletes/142099331/activity-summary/9380ad535eb75d4914a160d9278897b6d7fd2097"></iframe></div></div>
+<figure class="vid"><video controls muted playsinline preload="none" poster="photos/bouldering.jpg" width="720" height="1050" src="videos/bouldering.mp4" aria-label="Pang-Yen climbing an indoor bouldering wall"></video><figcaption>Bouldering</figcaption></figure>
+<div class="widget"><iframe title="My latest runs on Strava" height="454" width="300" scrolling="no" loading="lazy" src="https://www.strava.com/athletes/142099331/latest-rides/9380ad535eb75d4914a160d9278897b6d7fd2097"></iframe></div></div></div></section>
 </main>
 
-<footer class="band foot" id="contact"><div><div class="head" style="margin:0"><h2>Get in touch</h2><p>If you are hiring, I would like to hear from you.</p><div class="links"><a class="btn" href="mailto:leoleo841017@gmail.com">leoleo841017@gmail.com</a><a class="btn alt" href="https://www.linkedin.com/in/pang-yen-wang">Connect on LinkedIn</a><a class="btn alt" href="files/Pang-Yen-Wang-CV.pdf">See my CV (PDF)</a></div></div></div></footer>
+<footer class="band foot" id="contact"><h2>Hiring? Let's talk</h2><p>Email is the best way to reach me.</p><div class="links"><a class="btn" href="mailto:leoleo841017@gmail.com">leoleo841017@gmail.com</a><a class="btn alt" href="https://www.linkedin.com/in/pang-yen-wang">Connect on LinkedIn</a><a class="btn alt" href="files/Pang-Yen-Wang-CV.pdf">See my CV (PDF)</a></div></footer>
 <script>
 // C-Trap illustration: every frame is worked out from the clock t (seconds), nothing is recorded data.
 {const svg=document.getElementById('trap'),btn=document.getElementById('trapb'),Y=130,RUN=11,LOOP=14.5;
-let W=900,fs=15,t=0,last=0,playing=!matchMedia('(prefers-reduced-motion:reduce)').matches,seen=false,raf=0;
+let W=900,fs=15,t=4,last=0,playing=!matchMedia('(prefers-reduced-motion:reduce)').matches,seen=false,raf=0;
 const mix=(a,b,w)=>a+(b-a)*w,ease=v=>{v=Math.min(1,Math.max(0,v));return v*v*(3-2*v)};
 function draw(){
   const L=70,R=W-70,a=W*.2,end=W-150,x0=a+32,x=mix(x0,end,ease(t/RUN)*.5+Math.min(1,t/RUN)*.5),C=-45;
@@ -149,7 +149,7 @@ function draw(){
   svg.innerHTML=cone(42)+cone(W-42)+`<g opacity="${Math.max(0,fade).toFixed(2)}"><path d="${rungs}" stroke="#a98a9f" stroke-width="1.6"/><g fill="none" stroke-width="3.2" stroke-linejoin="round"><path d="${line(low,L,a)}${line(low,x-20,R)}" stroke="#ffcf3f"/><path d="${coil}${tip}" stroke="#ffcf3f" stroke-width="2.4"/><path d="${line(top,L,R)}" stroke="#fff1f6"/></g><g fill="#cfe2ff" stroke="#21101f" stroke-width="1.5">${rpa}${spot}</g><g fill="#b79be0" stroke="#21101f" stroke-width="1.5"><rect x="${(x-21).toFixed(1)}" y="${Y+C-26}" width="21" height="54" rx="8"/><rect x="${x.toFixed(1)}" y="${Y+C-26}" width="21" height="54" rx="8"/></g><circle cx="${(x+19).toFixed(1)}" cy="${Y+C-25}" r="13" fill="#3fe070" opacity=".28"/><circle cx="${(x+19).toFixed(1)}" cy="${Y+C-25}" r="7.5" fill="#3fe070" stroke="#21101f" stroke-width="1.5"/><text x="${(x+36).toFixed(1)}" y="${Y+C-16}" fill="#fbeef6" font-size="${fs.toFixed(1)}" font-weight="600">CMG</text></g>`+bead(42)+bead(W-42)}
 function tick(n){t=(t+Math.min(.1,(n-last)/1000))%LOOP;last=n;draw();raf=requestAnimationFrame(tick)}
 function sync(){btn.textContent=playing?'Pause':'Play';cancelAnimationFrame(raf);if(playing&&seen){last=performance.now();raf=requestAnimationFrame(tick)}}
-function size(){const c=svg.clientWidth||900;W=c>620?900:c>420?600:380;fs=15*W/c;svg.setAttribute('viewBox',`0 0 ${W} 190`);draw()}
+function size(){const c=svg.clientWidth||900;W=c>1000?1200:c>620?900:c>420?600:380;fs=15*W/c;svg.setAttribute('viewBox',`0 0 ${W} 190`);draw()}
 if(!playing)t=7;
 btn.onclick=()=>{playing=!playing;sync()};addEventListener('resize',size);
 new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;sync()}).observe(svg);size();sync()}
