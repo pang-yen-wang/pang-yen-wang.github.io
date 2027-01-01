@@ -40,7 +40,8 @@ nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;tex
 .cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px 56px}ol{margin-top:28px;display:grid;gap:28px}
 .yr{display:block;font:700 20px Gabarito,system-ui,sans-serif;color:light-dark(#b52a16,#ff9a80);margin-bottom:4px}.at{font-weight:600;margin:4px 0}
 .paper{margin-top:40px;background:var(--soft);border-radius:10px;padding:22px 24px}.paper p{margin-top:10px}.paper a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-.out{background:var(--sun);color:var(--plum);padding-bottom:0}.out p{margin-top:12px;font-size:19px}.scenebox{background:linear-gradient(#ffcf3f,#ffb241 80%,#fbe3ea 80% 83.5%,#f3b9c9 83.5%)}.scene{display:block;width:100%;max-width:1160px;height:auto;margin:auto}
+.out{background:var(--sun);color:var(--plum);padding-bottom:0}.out p{margin-top:12px;font-size:19px}.out{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 56px;align-items:start}.motto blockquote{margin:0;font:700 clamp(33px,5vw,58px)/1.05 Gabarito,system-ui,sans-serif;color:#a82310}.motto span{display:block}.motto figcaption{font-weight:400;margin-top:14px}
+.scenebox{background:linear-gradient(#ffcf3f,#ffb241 80%,#fbe3ea 80% 83.5%,#f3b9c9 83.5%)}.scene{display:block;width:100%;max-width:1160px;height:auto;margin:auto}
 .food{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 20px;margin-top:28px}
 figure{margin:0}figure img{display:block;width:100%;height:auto;border-radius:10px}figcaption{margin-top:10px;font-weight:600}.trap figcaption{margin:0;font-weight:400}
 .train{background:var(--red);color:#fff}.move{display:grid;grid-template-columns:minmax(0,1fr) 290px 332px;gap:28px 40px;align-items:start}.move .btn{margin:22px 0}.move p{margin-top:12px}
@@ -51,6 +52,7 @@ p,.tools li,.trap figcaption span{text-align:justify;-webkit-hyphens:auto;hyphen
 .role,.at,.tools b,.out p,.foot p{text-align:left;-webkit-hyphens:manual;hyphens:manual}
 @media(min-width:701px){.top .say{-webkit-hyphens:manual;hyphens:manual}}
 @media(max-width:1000px){.g3,.tools,.tech,.facts ul{grid-template-columns:repeat(2,minmax(0,1fr))}.move{grid-template-columns:repeat(2,minmax(0,1fr))}.move>:first-child{grid-column:1/-1}}
+@media(max-width:860px){.out{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.me{width:128px;border-width:4px;grid-row:1}.g3,.cols,.tools,.move{grid-template-columns:minmax(0,1fr)}.food{grid-template-columns:repeat(2,minmax(0,1fr))}.trap figcaption{align-items:flex-start}nav{gap:0 12px;font-size:15px}.top .say{font-size:18px}}
 @media(max-width:480px){.tech{grid-template-columns:minmax(0,1fr)}.links .btn{flex:1 1 auto;justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -98,7 +100,8 @@ p,.tools li,.trap figcaption span{text-align:justify;-webkit-hyphens:auto;hyphen
 <li><span class="yr">2014–2018</span><div><h3>Bachelor of Science in Agricultural Chemistry</h3><p class="at">National Taiwan University</p><p>Focus: biochemistry, microbiology and food chemistry</p></div></li></ol>
 <div class="paper"><h3>Publication and conferences</h3><p>A 5′→3′ strand exchange polarity is intrinsic to RecA nucleoprotein filaments. Nucleic Acids Research, 2019. Co-first author.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6547424">Read the paper</a><p>Conferences: NWO Biophysics in the Netherlands, and the Annual Meeting of the Molecular Biology Society of Japan.</p></div></div></div></section>
 
-<section id="outside"><div class="band out"><h2>Outside the lab</h2><p>Cooking, baking, running and bouldering.</p></div><div class="scenebox"><svg class="scene" viewBox="0 0 1200 400" role="img" aria-label="A kitchen counter with a lab flask, a steaming pot, a loaf of bread and a running shoe">
+<section id="outside"><div class="band out"><div><h2>Outside the lab</h2><p>Cooking, baking, running and bouldering.</p></div>
+<figure class="motto"><blockquote>“Get busy living, <span>or get busy dying.”</span></blockquote><figcaption>Motto from <cite>The Shawshank Redemption</cite>, favourite movie</figcaption></figure></div><div class="scenebox"><svg class="scene" viewBox="0 0 1200 400" role="img" aria-label="A kitchen counter with a lab flask, a steaming pot, a loaf of bread and a running shoe">
 <defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#ffcf3f"/><stop offset="1" stop-color="#ffab3d"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#e79a45"/><stop offset="1" stop-color="#b8602a"/></linearGradient><linearGradient id="p" x2="1"><stop stop-color="#f0563c"/><stop offset="1" stop-color="#a92413"/></linearGradient><linearGradient id="k" x2="1"><stop stop-color="#6a3a62"/><stop offset="1" stop-color="#2d1329"/></linearGradient></defs>
 <path fill="url(#w)" d="M0 0h1200v400H0z"/>
 <circle cx="600" cy="230" r="205" fill="#ffe28a"/>
